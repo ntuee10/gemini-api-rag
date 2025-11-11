@@ -1,0 +1,11 @@
+# Gemini API SDK
+google-genai>=0.3.0
+
+# Apify Client
+apify-client>=1.7.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Rich terminal UI for better user experience
+rich>=13.0.0
