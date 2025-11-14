@@ -29,6 +29,20 @@ wheels/
 # Video transcripts directory
 transcripts/
 
+# Chatbot data directories
+data/
+chatbot.db
+*.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Podcasts and uploads
+*.mp3
+*.wav
+
 # IDE
 .vscode/
 .idea/
@@ -39,3 +53,7 @@ transcripts/
 # OS
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+logs/
